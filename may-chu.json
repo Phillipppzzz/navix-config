@@ -1,0 +1,21 @@
+{
+  "tiles": [
+    { "url": "https://tiles.openfreemap.org/planet/latest/{z}/{x}/{y}.pbf", "credit": "© OpenMapTiles © OpenStreetMap" },
+    { "url": "https://tiles.stadiamaps.com/data/openmaptiles/{z}/{x}/{y}.pbf?api_key={key}", "credit": "© Stadia Maps © OpenMapTiles © OpenStreetMap" }
+  ],
+  "routing": [
+    "https://api.stadiamaps.com/route/v1?api_key={key}",
+    "https://valhalla1.openstreetmap.de/route"
+  ],
+  "speedLimits": [
+    "https://api.stadiamaps.com/trace_attributes/v1?api_key={key}",
+    "https://valhalla1.openstreetmap.de/trace_attributes"
+  ],
+  "cameras": [
+    "https://overpass-api.de/api/interpreter",
+    "https://overpass.private.coffee/api/interpreter"
+  ],
+  "search": ["https://photon.komoot.io/api/"],
+  "takesTurns": true,
+  "cameraCountries": ["VN"]
+}
