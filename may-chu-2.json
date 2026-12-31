@@ -24,7 +24,7 @@
     "https://valhalla1.openstreetmap.de/trace_attributes"
   ],
   "cameras": [
-    "https://overpass-api.de/api/interpreter",
+"https://103-121-90-193.sslip.io/camera",     "https://overpass-api.de/api/interpreter",
     "https://overpass.private.coffee/api/interpreter"
   ],
   "search": [
