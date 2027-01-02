@@ -7,20 +7,14 @@
     {
       "url": "https://103-121-90-193.sslip.io/bando/{z}/{x}/{y}.pbf#api_key=pro",
       "credit": "© OpenMapTiles © OpenStreetMap · Powered by Geoapify"
-    },
-    {
-      "url": "https://tiles.stadiamaps.com/data/openmaptiles/{z}/{x}/{y}.pbf?api_key={key}",
-      "credit": "© Stadia Maps © OpenMapTiles © OpenStreetMap"
     }
   ],
   "routing": [
     "https://103-121-90-193.sslip.io/route#api_key=pro",
-    "https://api.stadiamaps.com/route/v1?api_key={key}",
     "https://valhalla1.openstreetmap.de/route"
   ],
   "speedLimits": [
     "https://103-121-90-193.sslip.io/trace_attributes#api_key=pro",
-    "https://api.stadiamaps.com/trace_attributes/v1?api_key={key}",
     "https://valhalla1.openstreetmap.de/trace_attributes"
   ],
   "cameras": [
